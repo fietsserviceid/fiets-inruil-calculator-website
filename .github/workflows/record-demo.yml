@@ -28,7 +28,14 @@ jobs:
           done
       - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
       - run: npx playwright install --with-deps chromium
+      - name: Install MP4 encoder
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg
       - run: node scripts/record-demo.mjs demo-source
+      - uses: actions/upload-artifact@v4
+        with:
+          name: raw-browser-recording
+          path: demo-recording/*.webm
+          retention-days: 7
       - name: Encode verified MP4
         run: |
           set -euo pipefail
