@@ -1,62 +1,80 @@
 <!doctype html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fiets Inruil Calculator</title>
-  <link rel="icon" href="favicon.ico">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102d4d">
+<meta name="description" content="De Fiets Service ID Inruilcalculator voor fietsdealers. Bereken een indicatieve inruilwaarde, houd rekening met kosten en btw en maak professionele inruiloffertes.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none';">
+<title>Fiets Service ID | Inruilcalculator voor fietsdealers</title>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css?v=11.2">
 </head>
 <body>
-  <nav>
-    <div class="inner">
-      <img src="images/logo.png" alt="Fiets Service ID Logo">
-      <a class="btn" href="https://fietsinruil.fietsserviceid.nl/">naar de inruil calculator</a>
+<a class="skip" href="#main">Direct naar inhoud</a>
+<header class="site-header">
+ <div class="wrap header-inner">
+  <a class="brand" href="./" aria-label="Fiets Service ID home"><img src="images/logo.png" alt="Fiets Service ID"></a>
+  <nav aria-label="Hoofdnavigatie"><a href="#demo">Demo</a><a href="#functies">Functies</a><a href="#werkwijze">Werkwijze</a><a href="#licentie">Licentie</a></nav>
+  <a class="button button-small" href="https://fietsinruil.fietsserviceid.nl/">Open calculator <span aria-hidden="true">→</span></a>
+ </div>
+</header>
+<main id="main">
+ <section class="hero">
+  <div class="wrap hero-grid">
+   <div class="hero-copy">
+    <p class="eyebrow on-dark">FIETS SERVICE ID / DEALER TOOLS</p>
+    <h1>Meer inzicht.<br>Een beter <span>inruiladvies.</span></h1>
+    <p class="lead">Van fietsgegevens naar een onderbouwde inruilprijs. De vernieuwde calculator helpt fietsdealers snel en consistent te taxeren, met aandacht voor kosten, btw en de verwachte dealerbijdrage.</p>
+    <div class="button-row"><a class="button" href="https://fietsinruil.fietsserviceid.nl/">Licentie aanvragen <span aria-hidden="true">→</span></a><a class="button button-ghost" href="#voorbeeld">Bekijk rekenvoorbeeld</a></div>
+    <p class="hero-note">Voor professionele fietsdealers · Desktop, tablet en mobiel</p>
+   </div>
+   <div class="preview" id="voorbeeld" aria-label="Illustratief taxatievoorbeeld">
+    <div class="preview-head"><div><p class="eyebrow">01 / TAXATIE</p><h2>Fietsgegevens</h2></div><span class="tag">Voorbeeld</span></div>
+    <div class="field-grid">
+     <div class="field"><small>Type fiets</small><strong>E-bike</strong></div><div class="field"><small>Merk</small><strong>Gazelle</strong></div>
+     <div class="field"><small>Leeftijd</small><strong>5 jaar</strong></div><div class="field"><small>Nieuwprijs</small><strong>€ 2.700</strong></div>
+     <div class="field"><small>Kilometerstand</small><strong>8.000 km</strong></div><div class="field"><small>Staat / accu</small><strong>Goed / Goed</strong></div>
     </div>
-  </nav>
-
-  <header class="hero">
-    <div class="inner">
-      <div class="hero-left">
-        <img class="logo" src="images/logo.png" alt="Fiets Service ID Logo">
-        <h1>Maak inruilen eenvoudig, snel en transparant</h1>
-        <p class="sub">Binnen 30 seconden een eerlijke, marktconforme inruilwaarde – professioneel en consistent.</p>
-        <a class="btn" href="https://fietsinruil.fietsserviceid.nl/">Calculator licentie aanvragen</a>
-      </div>
-      <div class="hero-right">
-        <img class="price-star" src="images/price-star.png" alt="Prijs €99 per jaar">
-      </div>
-    </div>
-  </header>
-
-  <main class="container">
-    <h2>Demo video</h2>
-    <div class="video-wrapper">
-      <video autoplay loop muted playsinline poster="images/phone.png">
-        <source src="videos/demo.mp4" type="video/mp4">
-      </video>
-    </div>
-
-    <h2>Waarom fietsdealers het gebruiken</h2>
-    <section class="grid-two">
-      <div>
-        <h3>Ontdek de Fiets Inruil Calculator!</h3>
-        <p>Veel klanten willen hun oude fiets inruilen, maar het bepalen van een eerlijke en snelle inruilprijs kost vaak tijd en discussie. Met de <strong>Fiets Inruil Calculator</strong> heb je direct een professioneel en transparant hulpmiddel in handen.</p>
-        <ul>
-          <li>✔ Snel en eenvoudig inruilprijzen berekenen</li>
-          <li>✔ Zorgt voor vertrouwen en duidelijkheid bij klanten</li>
-          <li>✔ Verhoogt conversie en verkoopkansen</li>
-          <li>✔ Speciaal ontwikkeld voor fietsdealers</li>
-          <li>✔ Werkt direct in de browser als app op mobiel of pc – geen ingewikkelde installatie</li>
-          <li>✔ Werkt voor alle merken</li>
-          <li>✔ 7 dagen gratis DEMO</li>
-        </ul>
-        <p>Laat klanten direct zien wat hun fiets waard is en maak het verkoopproces sneller, makkelijker en professioneler.</p>
-      </div>
-      <div>
-        <img src="images/phone.png" alt="App screenshot">
-      </div>
-    </section>
-  </main>
-</body>
-</html>
+    <div class="result"><p class="eyebrow">02 / ADVIES</p><p>Geadviseerde inruilwaarde</p><strong class="amount">€ 525,00</strong></div>
+    <div class="metrics"><div><small>Verkoopwaarde</small><strong>€ 1.070</strong></div><div><small>Geschatte margebtw</small><strong>€ 94,59</strong></div><div><small>Dealerbijdrage</small><strong>€ 225,41</strong></div></div>
+    <p class="example-note">Illustratie op basis van versie 11.2: € 225 aan kosten en accucorrectie, 20% gewenste bijdrage, margeregeling. Geen bindende taxatie.</p>
+   </div>
+  </div>
+ </section>
+ <div class="wrap highlights" aria-label="Productkenmerken"><div><strong>9</strong><span>fietstypen</span></div><div><strong>€ 99</strong><span>per jaar, ex. btw</span></div><div><strong>10</strong><span>apparaten volgens licentievoorwaarden</span></div><div><strong>11.2</strong><span>vernieuwde calculator</span></div></div>
+ <section class="section wrap demo-section" id="demo">
+  <p class="eyebrow">BEKIJK DE CALCULATOR IN ACTIE</p>
+  <h2>Van fietsgegevens naar inruilofferte.</h2>
+  <p class="section-intro">In 41 seconden zie je de nieuwe calculator in gebruik: fietsgegevens, kosten, automatische margebtw, een indicatief inruiladvies, de klantofferte en het kenniscentrum.</p>
+  <div class="demo-video"><video controls playsinline preload="metadata" aria-label="Demonstratie van Fiets Service ID Inruilcalculator 11.2 met Nederlandse bijschriften"><source src="videos/demo-11-2.mp4" type="video/mp4">Je browser kan de video niet afspelen. <a href="videos/demo-11-2.mp4">Download de demo als MP4.</a></video></div>
+  <p class="caveat">Opgenomen met de werkelijke versie 11.2, uitsluitend fictieve gegevens, zonder gesproken audio. <a href="videos/demo-11-2.mp4" download>Download de demovideo.</a></p>
+ </section>
+ <section class="section wrap" id="functies">
+  <p class="eyebrow">GEMAAKT VOOR DE WERKPLAATS EN WINKEL</p><h2>Alles voor een onderbouwde inruilprijs.</h2><p class="section-intro">Een overzichtelijke werkwijze, met de belangrijkste informatie bij elkaar. De dealer houdt altijd de eindbeslissing.</p>
+  <div class="features">
+   <article><span class="feature-number">01</span><h3>Fietsgericht taxeren</h3><p>Van e-bike en stadsfiets tot racefiets, gravelbike, ATB, bakfiets en speedpedelec. Kies merk, leeftijd, conditie en waar relevant accu, kilometers en remtype.</p></article>
+   <article><span class="feature-number">02</span><h3>Inzicht in kosten en marge</h3><p>Neem reparatie, garantie, verkoopkosten en accucorrectie mee. Stel de gewenste bijdrage zelf in.</p></article>
+   <article><span class="feature-number">03</span><h3>Automatische margebtw</h3><p>Een indicatieve berekening per fiets voor geschikte margegoederen. Voor andere btw-situaties blijft handmatige reservering mogelijk.</p></article>
+   <article><span class="feature-number">04</span><h3>Professionele inruilofferte</h3><p>Maak een overzichtelijke offerte voor je klant, met een adviesbedrag en geldigheidsduur. Print de offerte of sla deze op als PDF.</p></article>
+   <article><span class="feature-number">05</span><h3>Kenniscentrum en feedback</h3><p>Zoek uitleg over taxeren, accu, btw en offertes. Meld ontbrekende merken, afwijkende waarden of verbeterideeën vanuit de calculator.</p></article>
+   <article><span class="feature-number">06</span><h3>Overal bij de hand</h3><p>Gebruik de calculator op computer, tablet of smartphone. Voeg de webapp toe aan je beginscherm wanneer je browser dit ondersteunt.</p></article>
+  </div>
+  <p class="caveat">De waarderingen zijn indicatief en niet voor iedere fiets volledig marktgevalideerd. Controleer het advies op basis van inspectie, actuele markt en eigen verkoopervaring. De btw-indicatie vervangt geen aangifte; bij fietsen geldt in beginsel de globalisatiemethode.</p>
+ </section>
+ <section class="workflow section" id="werkwijze"><div class="wrap">
+  <p class="eyebrow">IN DRIE STAPPEN</p><h2>Van taxatie naar voorstel.</h2>
+  <div class="steps"><article><span>1</span><h3>Vul de fietsgegevens in</h3><p>Kies het type en merk. Voeg de leeftijd, conditie, aanschafprijs en relevante technische gegevens toe.</p></article><article><span>2</span><h3>Controleer het advies</h3><p>Pas de kosten en btw-regeling aan de situatie aan. Bekijk de verwachte verkoopwaarde, inruilprijs en bijdrage.</p></article><article><span>3</span><h3>Maak een offerte</h3><p>Bespreek het voorstel met de klant en maak een printbare inruilofferte.</p></article></div>
+ </div></section>
+ <section class="section wrap license-grid" id="licentie">
+  <div><p class="eyebrow">LICENTIE VOOR FIETSDEALERS</p><h2>Een hulpmiddel voor iedere werkdag.</h2><p class="section-intro">Vraag een installatiecode aan via het aanmeldscherm van de calculator. Na beoordeling ontvang je de code waarmee je de app kunt activeren.</p><div class="faq">
+   <details><summary>Hoe vraag ik een installatiecode aan?</summary><p>Open de calculator en kies bij het aanmeldscherm voor een aanvraag. Vul je bedrijfsgegevens in en verstuur het e-mailconcept naar info@fietsserviceid.nl.</p></details>
+   <details><summary>Kan ik eerst kennismaken?</summary><p>Neem contact op via <a href="mailto:info@fietsserviceid.nl?subject=Proefgebruik%20Inruilcalculator">info@fietsserviceid.nl</a> en vraag naar de mogelijkheden voor zeven dagen proefgebruik.</p></details>
+   <details><summary>Wordt mijn licentie automatisch verlengd?</summary><p>Verlenging gebeurt handmatig. Neem contact op met Fiets Service ID wanneer je licentie bijna verloopt.</p></details>
+   <details><summary>Waar vind ik uitleg?</summary><p>De calculator heeft een doorzoekbaar kenniscentrum. Je kunt ook de <a href="https://fietsserviceid.github.io/fiets-inruil-beheer/handleiding/">openbare dealerhandleiding</a> raadplegen.</p></details>
+  </div></div>
+  <aside class="price-card"><p class="eyebrow">JAARLICENTIE</p><h3>Fiets Service ID</h3><p class="price"><strong>€ 99</strong><span>/ jaar</span></p><p class="price-tax">Exclusief btw</p><ul><li>Maximaal 10 apparaten volgens licentievoorwaarden</li><li>Alle beschikbare fietstypen en merkgegevens</li><li>Taxaties, btw-indicatie en inruiloffertes</li><li>Kenniscentrum en dealerfeedback</li></ul><a class="button button-wide" href="https://fietsinruil.fietsserviceid.nl/">Licentie aanvragen <span aria-hidden="true">→</span></a><a class="text-link" href="mailto:info@fietsserviceid.nl?subject=Vraag%20over%20Inruilcalculator">Stel een vraag</a></aside>
+ </section>
+</main>
+<footer><div class="wrap footer-inner"><div><strong>Fiets Service ID</strong><p>Inruilcalculator voor professionele fietsdealers.</p></div><div><a href="mailto:info@fietsserviceid.nl">info@fietsserviceid.nl</a><a href="https://fietsinruil.fietsserviceid.nl/">Open calculator</a><a href="https://fietsserviceid.github.io/fiets-inruil-beheer/handleiding/">Dealerhandleiding</a></div></div></footer>
+</body></html>
