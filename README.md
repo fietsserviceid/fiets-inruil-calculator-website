@@ -1,9 +1,6 @@
-# Fiets Inruil Calculator – Production Site (Hero met foto, favicon, video)
+# Fiets Service ID — openbare productwebsite
+Vernieuwde website in de huisstijl van Inruilcalculator 11.2.0. Statische HTML en CSS, relatieve lokale bestandspaden voor GitHub Pages. De daadwerkelijke calculator en licentieaanvragen staan op https://fietsinruil.fietsserviceid.nl/. Deze website verzamelt geen formuliergegevens en bevat geen beheerderslogin. De oude loginpagina verwijst bezoekers naar de echte calculator.
 
-## Gebruik
-- Upload alle bestanden naar de root van je GitHub Pages repo.
-- Plaats je MP4 als `videos/demo.mp4` (of pas het pad in `index.html` aan).
-- Paden zijn relatief, werkt op subpad (`<org>.github.io/<repo>`).
+Het taxatievoorbeeld is een illustratie van de huidige calculator (Gazelle, vijf jaar, nieuwprijs 2700, 8000 km, goede conditie en accu, reparatie 100, reserve 75, accucorrectie 50, bijdrage 20%, marge-btw). Geen interactieve taxatie of gegarandeerde marktprijs. De eerder geadverteerde prijs van 99 euro per jaar ex. btw en tien apparaten volgens de licentievoorwaarden zijn behouden. Vraag naar proefgebruik via e-mail; geen automatische demolicentie.
 
-## Favicons
-- favicon.ico, favicon-16.png, favicon-32.png zijn gegenereerd vanuit het logo.
+Oud beeldmateriaal en demo.mp4 blijven in de repository maar worden niet getoond omdat ze de vorige interface weergeven. Het beheerportaal blijft afgesloten; voeg hier geen beheerlinks, klantgegevens of codes toe.
