@@ -1,0 +1,28 @@
+name: Website controle
+on:
+  push:
+    branches: [website-11-2-vernieuwing, main]
+    paths: ['index.html','login.html','style.css','images/**','tests/**','.github/workflows/website-check.yml']
+  pull_request:
+    paths: ['index.html','login.html','style.css','images/**','tests/**','.github/workflows/website-check.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/website.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: website-voorbeeld
+          path: website-*.png
+          retention-days: 7
